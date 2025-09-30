@@ -1,0 +1,21 @@
+{
+  "name": "blackarch-code-theme",
+  "displayName": "Blackarch Code Theme",
+  "description": "blackarch-code-theme, the theme isn't mine",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Blackarch Code Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Blackarch Code Theme-color-theme.json"
+      }
+    ]
+  }
+}
